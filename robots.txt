@@ -1,0 +1,67 @@
+# robots.txt — 파파스테이크 (PAPA STEAK)
+# 모든 검색엔진과 AI 크롤러의 수집을 허용합니다.
+# 배포 후 아래 sitemap 주소의 도메인을 실제 도메인으로 바꿔 주세요.
+
+User-agent: *
+Allow: /
+Disallow:
+
+# ---- AI / LLM 크롤러 (명시 허용) ----
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+# AI 에이전트용 요약 문서
+# /llms.txt
+
+Sitemap: https://papasteak-taean.github.io/sitemap.xml

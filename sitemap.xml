@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  파파스테이크 사이트맵
+  배포 시 아래 loc 의 https://papasteak-taean.github.io 을 실제 도메인으로 모두 바꿔 주세요.
+  (예: https://papasteak.co.kr/, https://papasteak.github.io/)
+  페이지가 하나뿐이라 URL 1개입니다. 하위 페이지(예: /menu)를 만들면 <url> 을 추가하세요.
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://papasteak-taean.github.io/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://papasteak-taean.github.io/images/hero-taco-1200.jpg</image:loc>
+      <image:title>파파스테이크 2인 모둠타코</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://papasteak-taean.github.io/images/menu-cheesesteak-1200.jpg</image:loc>
+      <image:title>파파스테이크 2인 필리치즈스테이크</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://papasteak-taean.github.io/images/gallery-spread-1200.jpg</image:loc>
+      <image:title>모둠타코와 포케 4종 한 상</image:title>
+    </image:image>
+  </url>
+</urlset>
